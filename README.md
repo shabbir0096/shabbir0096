@@ -8,7 +8,7 @@
 
 📍 Brno, Czech Republic &nbsp;·&nbsp; 💼 5+ years in Flutter & native Android &nbsp;·&nbsp; 🟢 Open to new opportunities
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shabbir-abbas.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shabbir-portfolio-green.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shabbir-abbas-2228a7155/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shabbirabbas555@gmail.com)
 
